@@ -58,7 +58,7 @@ const HomePage = () => {
         <div className="relative px-6 lg:px-12 py-12 lg:py-24 max-w-7xl mx-auto">
           <div className="max-w-3xl">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-medium mb-8 animate-fade-in">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 lg:px-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xs lg:text-sm font-medium mb-6 lg:mb-8 animate-fade-in">
               <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
@@ -66,19 +66,19 @@ const HomePage = () => {
               <span className="tracking-wide text-green-100">AI-Powered Farming Assistant</span>
             </div>
             
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight tracking-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold mb-4 lg:mb-6 leading-tight tracking-tight">
               नमस्ते <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-300 to-emerald-400">{userName}</span>! 🙏
             </h1>
             
-            <p className="text-lg lg:text-xl text-neutral-300 mb-10 leading-relaxed max-w-2xl font-light">
+            <p className="text-base sm:text-lg lg:text-xl text-neutral-300 mb-8 lg:mb-10 leading-relaxed max-w-2xl font-light">
               अन्नदाता AI आपका डिजिटल कृषि साथी है। <br className="hidden sm:block"/> 
               <span className="text-white font-medium">मौसम</span>, <span className="text-white font-medium">मंडी भाव</span> और <span className="text-white font-medium">उन्नत खेती</span> की जानकारी एक क्लिक पर।
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <Link
                 to="/chat"
-                className="group inline-flex items-center justify-center gap-3 px-8 py-4 bg-white text-primary-900 font-bold rounded-2xl hover:bg-neutral-100 transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_rgba(255,255,255,0.5)] transform hover:-translate-y-1"
+                className="group inline-flex items-center justify-center gap-3 px-6 lg:px-8 py-3.5 lg:py-4 bg-white text-primary-900 font-bold rounded-2xl hover:bg-neutral-100 transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_rgba(255,255,255,0.5)] transform hover:-translate-y-1 w-full sm:w-auto"
               >
                 <div className="w-8 h-8 rounded-full bg-primary-100 flex items-center justify-center group-hover:scale-110 transition-transform">
                     <FaMicrophone className="w-4 h-4 text-primary-700" />
@@ -89,7 +89,7 @@ const HomePage = () => {
               
               <Link
                 to="/help"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/5 backdrop-blur-sm text-white font-semibold rounded-2xl hover:bg-white/10 transition-all border border-white/10 hover:border-white/20"
+                className="inline-flex items-center justify-center gap-2 px-6 lg:px-8 py-3.5 lg:py-4 bg-white/5 backdrop-blur-sm text-white font-semibold rounded-2xl hover:bg-white/10 transition-all border border-white/10 hover:border-white/20 w-full sm:w-auto"
               >
                 <FaPlay className="w-3 h-3" />
                 कैसे काम करता है?
@@ -101,14 +101,14 @@ const HomePage = () => {
 
       {/* Stats - Floating Card */}
       <div className="px-4 lg:px-8 -mt-8 lg:-mt-16 relative z-10 max-w-7xl mx-auto">
-        <div className="bg-white rounded-2xl lg:rounded-3xl shadow-xl shadow-neutral-900/5 border border-neutral-100 p-6 lg:p-10 grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-8 divide-x divide-neutral-100">
+        <div className="bg-white rounded-2xl lg:rounded-3xl shadow-xl shadow-neutral-900/5 border border-neutral-100 p-6 lg:p-10 grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-4 lg:gap-8 divide-x-0 md:divide-x divide-neutral-100">
            {[
              { label: 'Farmers', value: '10K+', sub: 'Trusted Users' },
              { label: 'Mandis', value: '500+', sub: 'Real-time Data' },
              { label: 'Support', value: '24/7', sub: 'AI Assistant' },
              { label: 'Language', value: 'हिंदी', sub: 'Voice Enabled' },
            ].map((stat, idx) => (
-             <div key={idx} className="text-center px-4 first:pl-0 last:pr-0">
+             <div key={idx} className="text-center px-2 lg:px-4">
                <p className="text-2xl lg:text-4xl font-bold text-neutral-900 mb-1">{stat.value}</p>
                <p className="text-xs uppercase tracking-wider text-neutral-500 font-semibold">{stat.label}</p>
                <p className="text-[10px] text-neutral-400 mt-1">{stat.sub}</p>
